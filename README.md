@@ -1,5 +1,6 @@
 # Bodde.Query.OData
 
+[![License](https://img.shields.io/badge/license-hippocratic%20license-orange.svg)](https://github.com/bodde/Bodde.Query.OData/blob/main/LICENSE)
 [![.NET Standard](https://img.shields.io/badge/.NET%20Standard-2.0-512BD4)](https://dotnet.microsoft.com/platform/dotnet-standard)
 [![Build](https://github.com/bodde/Bodde.Query.OData/actions/workflows/dotnet.yml/badge.svg)](https://github.com/bodde/Bodde.Query.OData/actions)
 [![Code coverage](https://img.shields.io/badge/code%20coverage-100%25-brightgreen)](https://github.com/bodde/Bodde.Query.OData/tree/main/Bodde.Query.OData.Test)
@@ -8,6 +9,13 @@
 Bodde.Query.OData provides reusable support for filtering, sorting, and paging `IQueryable<T>` collections with OData syntax.  
 It supports a lightweight partial, limited subset of OData query constructs, including `$filter`, `$orderby`, `$top`, `$skip`.  
 These constructs can describe queries without requiring a dependency on `Microsoft.OData` or the needing EDM models generation.
+
+## License
+
+Starting from version **2.0.0** , this project is licensed under the **[Hippocratic License 3.0](https://firstdonoharm.dev)**. Please see the [LICENSE](https://github.com/bodde/Bodde.Query.OData/blob/main/LICENSE) file for full details on permitted uses and ethical restrictions.
+
+### Previous Versions (MIT License)
+All releases up to version **1.5.0** remain permanently available under the **MIT License**. If you are currently using an older version and cannot comply with the updated license terms, you may continue to use, fork, and distribute those specific versions under the original MIT terms.
 
 
 ## Table of Contents

@@ -12,7 +12,7 @@
   </ItemGroup>
 
   <ItemGroup>
-    <PackageReference Include="Bodde.Common.Extensions" Version="1.5.0" />
+    <PackageReference Include="Bodde.Common.Extensions" Version="2.0.0" />
   </ItemGroup>
 
 </Project>
